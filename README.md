@@ -1,4 +1,4 @@
-# Selected, Copied — Text Selection Study
+﻿# Selected, Copied — Text Selection Study
 
 Inspired by [?What You See Is What You Get? (2012) by Jonas Lund](https://whatyouseeiswhatyouget.net/).
 
@@ -36,3 +36,7 @@ Named preview route: /whatyouseeiswhatyoudoiswhatyouget.
 
 ## About and credits
 The public About / Credits entry is in the bottom-right corner of the artwork. It links the original work and displays the same adaptation statement above. Its UI lives in src/components/text-selection/Credits.tsx and Credits.module.css.
+
+## Public artwork
+
+[Open the artwork](https://chen4936.github.io/text-selection-art/whatyouseeiswhatyoudoiswhatyouget/). The source lives on main. GitHub Pages serves the static files from the root of the gh-pages branch.
